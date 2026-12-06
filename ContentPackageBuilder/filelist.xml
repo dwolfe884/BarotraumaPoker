@@ -1,0 +1,4 @@
+﻿<contentpackage name="Poker" modversion="1.0.0" gameversion="0.17.8.0" corepackage="false">
+    <PluginInfo file="%ModDir%/PluginInfo.xml" />
+    <Item file="%ModDir%/Content/xml/pokertable.xml" />
+</contentpackage>

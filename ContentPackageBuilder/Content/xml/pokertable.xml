@@ -1,0 +1,23 @@
+﻿<Item identifier="pokertable" name="Poker Table" description="A sturdy submarine poker table. Gather up to five crewmates to play." scale="0.22" category="Equipment" tags="mediumitem" cargocontaineridentifier="metalcrate">
+  <Price baseprice="250" sold="true" soldeverywhere="true" minavailable="1" maxavailable="2" />
+  <Sprite texture="%ModDir%/Content/images/table.png" sourcerect="0,0,640,264" depth="0" origin="0.5,0.5" scale="1" />
+  <Body width="620" height="250" density="25" />
+  <Holdable selectkey="Select" pickkey="Use" slots="RightHand+LeftHand" msg="ItemMsgDetachWrench" PickingTime="5.0" aimpos="65,-10" handle1="0,0" attachable="true" aimable="true">
+    <RequiredItem items="wrench" type="Equipped" />
+  </Holdable>
+  <!-- Opens the custom PokerTable UI when the player interacts with the table -->
+  <PokerTable CanBeSelected="true" msg="ItemMsgInteractSelect">
+    <GuiFrame relativesize="0.58,0.62" minsize="720,460" maxsize="1060,660" anchor="Center" style="ItemUI" />
+    <TableBackgroundSprite texture="%ModDir%/Content/images/table_ui.png" sourcerect="0,0,960,516" origin="0.5,0.5" />
+    <CardBaseSprite texture="%ModDir%/Content/images/cards_atlas.png" sourcerect="0,0,128,180" origin="0.5,0.5" />
+    <CardSlotSprite texture="%ModDir%/Content/images/cards_atlas.png" sourcerect="128,0,128,180" origin="0.5,0.5" />
+    <CardBackSprite texture="%ModDir%/Content/images/cards_atlas.png" sourcerect="512,0,128,180" origin="0.5,0.5" />
+    <SuitSpadeSprite texture="%ModDir%/Content/images/cards_atlas.png" sourcerect="256,0,64,64" origin="0.5,0.5" />
+    <SuitHeartSprite texture="%ModDir%/Content/images/cards_atlas.png" sourcerect="320,0,64,64" origin="0.5,0.5" />
+    <SuitDiamondSprite texture="%ModDir%/Content/images/cards_atlas.png" sourcerect="384,0,64,64" origin="0.5,0.5" />
+    <SuitClubSprite texture="%ModDir%/Content/images/cards_atlas.png" sourcerect="448,0,64,64" origin="0.5,0.5" />
+    <DealSound file="%ModDir%/Content/audio/deal.ogg" volume="0.85" range="600" />
+    <FoldSound file="%ModDir%/Content/audio/fold.ogg" volume="0.85" range="600" />
+    <RevealSound file="%ModDir%/Content/audio/reveal.ogg" volume="0.85" range="600" />
+  </PokerTable>
+</Item>
